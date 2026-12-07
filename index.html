@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube — Video Loyiha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <button class="menu-btn" type="button" aria-label="Menyu">☰</button>
+      <a href="#" class="logo">
+        <span class="logo-icon">▶</span>
+        <span class="logo-text">YouTube</span>
+      </a>
+    </div>
+
+    <form class="search-box">
+      <input type="text" placeholder="Qidirish" aria-label="Qidirish">
+      <button type="submit" aria-label="Qidirish tugmasi">🔍</button>
+    </form>
+
+    <div class="header-right">
+      <button class="create-btn" type="button">+ Yaratish</button>
+      <div class="avatar">A</div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="#" class="nav-item active">🏠 Asosiy</a>
+      <a href="#" class="nav-item">⚡ Shorts</a>
+      <a href="#" class="nav-item">📺 Obunalar</a>
+      <hr class="divider">
+      <a href="#" class="nav-item">📁 Kutubxona</a>
+      <a href="#" class="nav-item">🕒 Tarix</a>
+    </aside>
+
+    <main class="content">
+      <div class="categories">
+        <button class="chip active" type="button">Hammasi</button>
+        <button class="chip" type="button">HTML & CSS</button>
+        <button class="chip" type="button">Git & GitHub</button>
+        <button class="chip" type="button">Video pleyer</button>
+        <button class="chip" type="button">Dasturlash</button>
+      </div>
+
+      <section class="video-grid">
+        <article class="video-card">
+          <div class="video-box">
+            <video controls preload="metadata" poster="poster-1.jpg">
+              <source src="videos/sample-1.mp4" type="video/mp4">
+              Brauzeringiz video pleyerni qoʻllab-quvvatlamaydi.
+            </video>
+            <span class="duration">12:45</span>
+          </div>
+          <div class="video-info">
+            <div class="channel-avatar">J</div>
+            <div class="video-meta">
+              <h3>Git va GitHub asoslari — Terminal orqali push va pull</h3>
+              <p>Junior IT Academy</p>
+              <span>24 ming koʻrish • 2 kun oldin</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-box">
+            <video controls preload="metadata" poster="poster-2.jpg">
+              <source src="videos/sample-2.mp4" type="video/mp4">
+              Brauzeringiz video pleyerni qoʻllab-quvvatlamaydi.
+            </video>
+            <span class="duration">08:20</span>
+          </div>
+          <div class="video-info">
+            <div class="channel-avatar">W</div>
+            <div class="video-meta">
+              <h3>CSS Grid va Flexbox bilan zamonaviy sahifa yasash</h3>
+              <p>Web Ustoz</p>
+              <span>18 ming koʻrish • 5 kun oldin</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-box">
+            <video controls preload="metadata" poster="poster-3.jpg">
+              <source src="videos/sample-3.mp4" type="video/mp4">
+              Brauzeringiz video pleyerni qoʻllab-quvvatlamaydi.
+            </video>
+            <span class="duration">19:10</span>
+          </div>
+          <div class="video-info">
+            <div class="channel-avatar">N</div>
+            <div class="video-meta">
+              <h3>Saytni GitHub'dan Netlify'ga bepul deploy qilish</h3>
+              <p>Dev Lab</p>
+              <span>9.5 ming koʻrish • 1 hafta oldin</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-box">
+            <video controls preload="metadata" poster="poster-4.jpg">
+              <source src="videos/sample-4.mp4" type="video/mp4">
+              Brauzeringiz video pleyerni qoʻllab-quvvatlamaydi.
+            </video>
+            <span class="duration">15:02</span>
+          </div>
+          <div class="video-info">
+            <div class="channel-avatar">K</div>
+            <div class="video-meta">
+              <h3>Jamoaviy kod yozishda conflict'larni toʻgʻri hal qilish</h3>
+              <p>Kod Markazi</p>
+              <span>14 ming koʻrish • 2 hafta oldin</span>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

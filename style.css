@@ -1,0 +1,274 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #0f0f0f;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 56px;
+  padding: 0 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 50%;
+}
+
+.menu-btn:hover {
+  background-color: #f2f2f2;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #0f0f0f;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.logo-icon {
+  background-color: #ff0000;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.search-box {
+  display: flex;
+  flex: 1;
+  max-width: 520px;
+}
+
+.search-box input {
+  width: 100%;
+  height: 38px;
+  padding: 0 14px;
+  border: 1px solid #cccccc;
+  border-right: none;
+  border-radius: 20px 0 0 20px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #1c62b9;
+}
+
+.search-box button {
+  width: 56px;
+  height: 38px;
+  border: 1px solid #cccccc;
+  background-color: #f8f8f8;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.search-box button:hover {
+  background-color: #efefef;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.create-btn {
+  border: 1px solid #e5e5e5;
+  background-color: #f9f9f9;
+  padding: 7px 14px;
+  border-radius: 18px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.create-btn:hover {
+  background-color: #ececec;
+}
+
+.avatar,
+.channel-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #1c62b9;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.layout {
+  display: flex;
+  min-height: calc(100vh - 56px);
+}
+
+.sidebar {
+  width: 220px;
+  padding: 12px;
+  border-right: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: #0f0f0f;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.nav-item:hover {
+  background-color: #f2f2f2;
+}
+
+.nav-item.active {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #e5e5e5;
+  margin: 8px 0;
+}
+
+.content {
+  flex: 1;
+  padding: 16px 24px;
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.chip {
+  border: none;
+  background-color: #f2f2f2;
+  color: #0f0f0f;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.chip:hover {
+  background-color: #e5e5e5;
+}
+
+.chip.active {
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px 16px;
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.video-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #000000;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.video-box video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.duration {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #ffffff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.video-info {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.video-meta h3 {
+  font-size: 15px;
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.video-meta p,
+.video-meta span {
+  display: block;
+  font-size: 13px;
+  color: #606060;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .search-box {
+    max-width: 220px;
+  }
+
+  .content {
+    padding: 14px;
+  }
+}
